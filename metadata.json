@@ -1,0 +1,6 @@
+{
+  "name": "Terra & Bloom Landscapes",
+  "description": "Premium landscaping design and maintenance for homes and estates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
